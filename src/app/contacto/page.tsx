@@ -240,7 +240,7 @@ export default function PaginaContacto() {
       <RevelarAlEntrar className={styles.tarjeta}>
         <div className={styles.encabezado}>
           <h1 className={styles.titulo}>
-            Contáctanos
+            Contactanos
             <SubrayadoTitulo align="center" compact />
           </h1>
           <p className={styles.descripcion}>
@@ -328,7 +328,7 @@ export default function PaginaContacto() {
                     id="tipoEvento"
                     className={styles.control}
                   >
-                    <option value="">Selecciona una opción</option>
+                    <option value="">Seleccioná una opción</option>
                     {EVENT_TYPES.map((tipo) => (
                       <option key={tipo} value={tipo}>
                         {tipo}

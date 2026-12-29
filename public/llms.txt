@@ -1,9 +1,25 @@
-# BitiCraft
+# Biticraft
 
-> Papelería creativa y detalles personalizados para eventos y celebraciones.
+> Estudio de papelería creativa, agendas y productos personalizados para eventos y emprendimientos en Mar del Plata, Buenos Aires, Argentina. (Marca local de papelería y gráfica; sin relación con otros proyectos o videojuegos homónimos).
 
 ## Páginas principales
 
-- [Inicio](https://biticraft.com/): Presentación de BitiCraft y sus servicios.
-- [Servicios](https://biticraft.com/servicios): Productos físicos, papelería digital y papelería funcional personalizada.
-- [Contacto](https://biticraft.com/contacto): Formulario para consultar por ideas y trabajos personalizados.
+- [Inicio](https://biticraft.com/): Presentación de Biticraft, enfoque artesanal y resumen de servicios en Mar del Plata.
+- [Servicios](https://biticraft.com/servicios): Catálogo completo de papelería creativa, gráfica digital, papelería funcional y piezas para marcas y emprendimientos.
+- [Contacto](https://biticraft.com/contacto): Formulario para consultar por ideas, cotizaciones y trabajos personalizados.
+
+## Servicios y productos
+
+- **Papelería Creativa**: Banderines, bolsitas golosineras, carteles de bienvenida, centros de mesa, gigantografías, golosinas personalizadas, kits de emergencia, letras 3D, packaging personalizado, piñatas, souvenirs, stickers personalizados, tags, tarjetas personalizadas, toppers decorativos y toppers para torta (para bodas, 15 años, cumpleaños, bautismos y comuniones).
+- **Gráfica Digital**: Invitaciones digitales (interactivas, estáticas o animadas), gráfica para bodas, kits imprimibles y productos digitales.
+- **Papelería Funcional**: Agendas docentes, agendas personalizadas, planners mensuales, cuadernos personalizados, calendarios, planillas de asistencia y recursos de organización.
+- **Marcas y emprendimientos**: Stickers y etiquetas, packaging, tags, tarjetas promocionales, cartelería y kits coordinados.
+
+## Ubicación, horarios y contacto
+
+- **Ciudad**: Mar del Plata, Provincia de Buenos Aires, Argentina
+- **Horarios**: Lunes a viernes de 09:00 a 19:00 · Sábados de 08:00 a 15:00
+- **WhatsApp**: +54 9 223 590-4320
+- **Email**: biticraft.contacto@gmail.com
+- **Instagram**: https://www.instagram.com/biticraft/
+- **Google Maps**: https://maps.google.com/maps?cid=10371590234948142223

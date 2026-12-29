@@ -153,9 +153,104 @@ const aplicacionesMarca = [
   },
 ];
 
+function buildServiceOffer(name: string, description?: string) {
+  return {
+    "@type": "Offer",
+    itemOffered: {
+      "@type": "Service",
+      name,
+      ...(description ? { description } : {}),
+      provider: {
+        "@id": "https://biticraft.com/#organization",
+      },
+      areaServed: "Mar del Plata, Buenos Aires, Argentina",
+    },
+  };
+}
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://biticraft.com/servicios#webpage",
+      url: "https://biticraft.com/servicios",
+      name: "Servicios de papelería creativa en Mar del Plata | Biticraft",
+      inLanguage: "es-AR",
+      isPartOf: {
+        "@id": "https://biticraft.com/#website",
+      },
+      about: {
+        "@id": "https://biticraft.com/#organization",
+      },
+      mainEntity: {
+        "@id": "https://biticraft.com/servicios#catalog",
+      },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Inicio",
+          item: "https://biticraft.com/",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Servicios",
+          item: "https://biticraft.com/servicios",
+        },
+      ],
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://biticraft.com/servicios#catalog",
+      name: "Servicios de papelería personalizada de Biticraft",
+      itemListElement: [
+        {
+          "@type": "OfferCatalog",
+          name: "Papelería Creativa",
+          itemListElement: papeleriaCreativa.map(({ nombre }) =>
+            buildServiceOffer(nombre),
+          ),
+        },
+        {
+          "@type": "OfferCatalog",
+          name: "Gráfica Digital",
+          itemListElement: graficaDigital.map(({ nombre, descripcion }) =>
+            buildServiceOffer(nombre, descripcion),
+          ),
+        },
+        {
+          "@type": "OfferCatalog",
+          name: "Papelería Funcional",
+          itemListElement: papeleriaFuncional.map(({ nombre, descripcion }) =>
+            buildServiceOffer(nombre, descripcion),
+          ),
+        },
+        {
+          "@type": "OfferCatalog",
+          name: "Marcas y emprendimientos",
+          itemListElement: aplicacionesMarca.map(({ nombre }) =>
+            buildServiceOffer(nombre),
+          ),
+        },
+      ],
+    },
+  ],
+};
+
 export default function PaginaServicios() {
   return (
     <div className={styles.pagina}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <section className={styles.hero} aria-labelledby="titulo-servicios">
         <div className={styles.container}>
           <RevelarAlEntrar className={styles.heroContenido}>
@@ -163,8 +258,9 @@ export default function PaginaServicios() {
               Nuestros Servicios
             </h1>
             <p className={styles.heroDescripcion}>
-              Papelería creativa, gráfica digital y papelería funcional para
-              acompañar tus ideas, proyectos y momentos más especiales.
+              Papelería creativa, gráfica digital y papelería funcional en Mar
+              del Plata y la zona, para acompañar tus ideas, proyectos y
+              momentos más especiales.
             </p>
             <div className={styles.heroDivider} aria-hidden="true">
               <span className={styles.heroDividerLine} />
@@ -272,7 +368,7 @@ export default function PaginaServicios() {
               >
                 <div className={styles.fotografiaPinata}>
                   <Image
-                    src="/servicios/papeleria-creativa/creativa-toppers-decorativos.webp"
+                    src="/servicios/papeleria-creativa/creativa-souvenir.webp"
                     alt="Souvenir decorativo con diseño de flores, mariposa, moño y estrella en tonos pastel."
                     fill
                     sizes="(min-width: 72rem) 12rem, (min-width: 64rem) 10rem, (min-width: 48rem) 38vw, 34vw"
