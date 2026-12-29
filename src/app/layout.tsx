@@ -15,33 +15,47 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL("https://biticraft.com"),
   title: {
-    default: "BitiCraft | Papelería creativa y detalles personalizados",
-    template: "%s | BitiCraft",
+    default: "Biticraft | Papelería creativa y personalizada en Mar del Plata",
+    template: "%s | Biticraft",
   },
   description:
-    "Papelería creativa y detalles personalizados para cumpleaños, bodas y eventos en Mar del Plata. Conocé BitiCraft y sus productos a medida.",
+    "Papelería creativa, agendas y productos personalizados para bodas, 15 años, cumpleaños y eventos en Mar del Plata. Conocé Biticraft.",
+  creator: "Biticraft",
+  publisher: "Biticraft",
+  category: "Papelería creativa y personalizada",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
     type: "website",
     url: "https://biticraft.com/",
-    siteName: "BitiCraft",
+    siteName: "Biticraft",
     locale: "es_AR",
-    title: "BitiCraft | Papelería creativa y detalles personalizados",
+    title: "Biticraft | Papelería creativa y personalizada en Mar del Plata",
     description:
-      "Papelería creativa y detalles personalizados para cumpleaños, bodas y eventos en Mar del Plata. Conocé BitiCraft y sus productos a medida.",
+      "Papelería creativa, agendas y productos personalizados para bodas, 15 años, cumpleaños y eventos en Mar del Plata. Conocé Biticraft.",
     images: [
       {
         url: "/social-preview.webp",
         width: 2172,
         height: 724,
-        alt: "Identidad visual de BitiCraft junto a una vista del sitio web y papelería para eventos.",
+        alt: "Identidad visual de Biticraft junto a una vista del sitio web y papelería para eventos.",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "BitiCraft | Papelería creativa y detalles personalizados",
+    title: "Biticraft | Papelería creativa y personalizada en Mar del Plata",
     description:
-      "Papelería creativa y detalles personalizados para cumpleaños, bodas y eventos en Mar del Plata. Conocé BitiCraft y sus productos a medida.",
+      "Papelería creativa, agendas y productos personalizados para bodas, 15 años, cumpleaños y eventos en Mar del Plata. Conocé Biticraft.",
     images: ["/social-preview.webp"],
   },
 };
@@ -52,7 +66,7 @@ export default function PlantillaPrincipal({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" className={dmSans.variable}>
+    <html lang="es-AR" className={dmSans.variable}>
       <body>
         <Navbar />
         <main className={styles.main}>{children}</main>

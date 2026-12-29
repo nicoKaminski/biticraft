@@ -21,9 +21,9 @@ export const SeccionSobreMi = () => {
               </p>
 
               <p>
-                Creamos papelería creativa y productos personalizados para
-                eventos, buscando que cada detalle acompañe tu idea y haga que
-                cada celebración se sienta realmente tuya.
+                Desde Mar del Plata creamos papelería creativa y productos
+                personalizados para eventos, buscando que cada detalle acompañe
+                tu idea y haga que cada celebración se sienta realmente tuya.
               </p>
 
               <p>

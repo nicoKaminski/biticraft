@@ -8,7 +8,7 @@ export const SeccionHero = () => {
       <HeroPaperPlaneMotion />
       <div className={styles.container}>
         <h1 className={styles.titulo}>
-          ¡Celebra con{" "}
+          ¡Celebrá con{" "}
           <span className={styles.palabraDestacada}>
             estilo
           </span>{" "}

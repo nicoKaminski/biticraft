@@ -17,13 +17,13 @@ export const Navbar = () => {
   const pathname = usePathname();
 
   return (
-    <nav className={styles.nav}>
+    <nav className={styles.nav} aria-label="Navegación principal">
       <div className={styles.container}>
         {/* --- Logo --- */}
         <Link href="/" className={styles.logoLink}>
           <Image
             src="/logo.webp"
-            alt="Logo BitiCraft"
+            alt="Logo Biticraft"
             width={150}
             height={50}
             className={styles.logo}

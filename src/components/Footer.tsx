@@ -8,7 +8,7 @@ export const Footer = () => {
       <div className={styles.container}>
         <div className={styles.bloquePrincipal}>
           <div className={styles.bloqueMarca}>
-            <span className={styles.nombreMarca}>BitiCraft</span>
+            <span className={styles.nombreMarca}>Biticraft</span>
             <p className={styles.descripcion}>
               El encanto está en los detalles.
             </p>
@@ -32,7 +32,7 @@ export const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className={styles.enlaceIcono}
-                aria-label="Instagram de BitiCraft"
+                aria-label="Instagram de Biticraft"
               >
                 <Instagram size={20} />
               </a>
@@ -41,14 +41,14 @@ export const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className={styles.enlaceIcono}
-                aria-label="WhatsApp de BitiCraft"
+                aria-label="WhatsApp de Biticraft"
               >
                 <MessageCircle size={20} />
               </a>
               <a
                 href="mailto:biticraft.contacto@gmail.com"
                 className={styles.enlaceIcono}
-                aria-label="Enviar email a BitiCraft"
+                aria-label="Enviar email a Biticraft"
               >
                 <Mail size={20} />
               </a>
